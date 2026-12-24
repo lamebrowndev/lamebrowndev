@@ -1,117 +1,67 @@
 <div align="center">
 
-![M. Salman Ahmed | AI Engineer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1E3A8A,100:06B6D4&height=240&section=header&text=M.%20SALMAN%20AHMED&fontSize=48&fontColor=FFFFFF&fontAlignY=36&desc=AI%20ENGINEER&descSize=16&descAlignY=55&animation=fadeIn)
+<a href="https://fizzyfinch.agency"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:12062B,100:3B2470&height=240&section=header&text=FIZZY%20FINCH&fontSize=56&fontColor=D0C4F0&fontAlignY=36&desc=WEBSITES%20PEOPLE%20BUY%20FROM&descSize=16&descAlignY=55&animation=fadeIn" alt="Fizzy Finch: websites people buy from" /></a>
 
-### Agents that act. Systems you can trust.
+### Designed to stand out. Built to sell.
 
-I build LLM applications with reliable tool use, grounded answers,<br />
-and the evaluation infrastructure to know when they work.
+I'm **Salman Ahmed**, the designer and developer behind [Fizzy Finch](https://fizzyfinch.agency).<br />
+I write, design and build websites that don't look like everyone else's,<br />
+and make it easy for customers to buy.
 
-**LLM Applications · RAG · AI Agents · Python**
+<a href="https://fizzyfinch.agency"><img src="https://img.shields.io/badge/See%20the%20studio-D4F34A?style=for-the-badge" alt="Visit Fizzy Finch" /></a>
+<a href="https://fizzyfinch.agency/contact-us"><img src="https://img.shields.io/badge/Get%20a%20quote-D0C4F0?style=for-the-badge" alt="Get a quote" /></a>
 
-<a href="https://www.linkedin.com/in/muhammad-salman-ahmed/"><img src="https://img.shields.io/badge/LinkedIn-1E3A8A?style=for-the-badge&logoColor=white" alt="Connect on LinkedIn" /></a>
-<a href="https://x.com/lamebrowndev"><img src="https://img.shields.io/badge/Follow%20on%20X-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="Follow on X" /></a>
-<a href="mailto:xdcoder3289@gmail.com"><img src="https://img.shields.io/badge/Email%20Me-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email M. Salman Ahmed" /></a>
+<a href="https://www.linkedin.com/in/muhammad-salman-ahmed/"><img src="https://img.shields.io/badge/LinkedIn-12062B?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://x.com/lamebrowndev"><img src="https://img.shields.io/badge/X-12062B?style=for-the-badge&logo=x&logoColor=D0C4F0" alt="X" /></a>
+<a href="https://www.instagram.com/sal.growth_"><img src="https://img.shields.io/badge/Instagram-12062B?style=for-the-badge&logo=instagram&logoColor=D0C4F0" alt="Instagram" /></a>
+<a href="https://www.tiktok.com/@sal.search_"><img src="https://img.shields.io/badge/TikTok-12062B?style=for-the-badge&logo=tiktok&logoColor=D0C4F0" alt="TikTok" /></a>
+<a href="https://youtube.com/@sal.growth"><img src="https://img.shields.io/badge/YouTube-12062B?style=for-the-badge&logo=youtube&logoColor=D0C4F0" alt="YouTube" /></a>
+<a href="mailto:xdcoder3289@gmail.com"><img src="https://img.shields.io/badge/Email-12062B?style=for-the-badge&logo=gmail&logoColor=D0C4F0" alt="Email" /></a>
 
-<sub>Islamabad, Pakistan &nbsp; / &nbsp; 4+ years in software engineering &nbsp; / &nbsp; 2+ years building LLM applications</sub>
-
-<br /><br />
-
-[About](#about) &nbsp; · &nbsp; [Impact](#impact) &nbsp; · &nbsp; [Selected Work](#selected-work) &nbsp; · &nbsp; [Toolkit](#toolkit)
+<sub>Islamabad → Worldwide &nbsp; / &nbsp; 7+ years as a marketer and software engineer</sub>
 
 </div>
 
 ---
 
-## About
+## Why Fizzy Finch
 
-I'm **M. Salman Ahmed**, an **AI Engineer** with a background in software engineering. I build **LLM applications, retrieval systems, and AI agents**. I connect language models to tools, data, and real workflows with explicit permissions, human approval, and observable execution.
+**Design that stands out is the edge.** Your customers compare you with other options, often in tabs that all look the same. If your site could belong to any of them, price is the easiest thing left to compare.
 
-My foundation is in frontend and API engineering. Today, I build across the agent lifecycle: orchestration, retrieval, tool integration, evaluation, and delivery. I pay close attention to the details that make a system dependable: how it handles a failed tool call, whose documents it can retrieve, when it asks for approval, and what each successful task costs.
+So I don't start from a template. The type, colour, motion and words are made for your business, and each one has a job: get you noticed, make you remembered, and lead people to the next step.
 
-**My approach:** make the behavior measurable, the permissions clear, and the failures recoverable.
+I bring **7+ years of experience as a marketer and software engineer**, so the person working out what makes people buy is the same person building the site.
 
-## Impact
+## What I do
 
-<table>
-<tr>
-<td align="center" width="33%">
-<h3>$0.18 → $0.11</h3>
-<strong>Cost per successful task</strong>
-<br /><sub>More efficient agent execution</sub>
-</td>
-<td align="center" width="33%">
-<h3>12% → 2%</h3>
-<strong>Stalled runs</strong>
-<br /><sub>Measured across 500 tests</sub>
-</td>
-<td align="center" width="33%">
-<h3>8.4s → 5.9s</h3>
-<strong>p95 latency</strong>
-<br /><sub>Measured across 500 replays</sub>
-</td>
-</tr>
-</table>
+What do you find yourself explaining on every sales call? That's often the first thing your website needs to say.
 
-At **Felic.io**, my work also includes hybrid retrieval over **24,000 documents**, reaching **0.86 Recall@5** on 200 queries, and integrating **6 MCP/API tools** with scoped access, input validation, and human approval for writes.
+- **Design that stands out and earns trust.** A look that's yours, with words, layout and page order shaped by what your customers ask before they buy.
+- **Faster websites.** Built, connected to the tools you use, and tested from the first tap to the enquiry in your inbox.
+- **More enquiries.** I find where visitors stop, then test changes to the page, the offer or the form.
 
-## Selected Work
+You work directly with me, from the first draft to launch.
 
-### 01 / [Citizen Service Workflow Agent](https://github.com/lamebrowndev/citizen-service-workflow-agent)
+## How it works
 
-**A prototype for completing service tasks through controlled tool use.**
-
-Built with Python, LangGraph, FastAPI, and MCP. Reached **96% tool-call accuracy across 600 labeled calls**, with a median of **4 steps per task**. Compared single-agent and multi-agent designs on 150 service tasks and selected single agents at equal task success.
-
-`Agent orchestration` `Tool use` `Human approval` `Architecture evaluation`
-
-### 02 / [Urdu-English Policy Assistant](https://github.com/lamebrowndev/urdu-english-policy-assistant)
-
-**A bilingual retrieval prototype with answers people can trace to their sources.**
-
-Combined pgvector and BM25 for hybrid retrieval, with cited answers, document-level permissions, and audit logs. Achieved **90% human-scored answer accuracy across 200 balanced Urdu and English policy questions**.
-
-`Hybrid RAG` `Multilingual retrieval` `Citations` `Access control`
+1. **Listen to your buyers.** We find what makes people hesitate and choose which pages to fix first.
+2. **Design and build.** I write the main page, design it, and send you a working version to try.
+3. **Launch and learn.** We check which pages lead to enquiries and decide what to try next.
 
 ## Toolkit
 
-**Languages & applications**
-
-![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=38BDF8)
-![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8)
-![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=38BDF8)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8)
-
-**Agents & retrieval**
-
-`LangGraph` · `LangChain` · `OpenAI SDK` · `AWS Bedrock` · `MCP`  
-`pgvector` · `BM25` · `Embeddings` · `Hybrid search` · `Access-aware retrieval`
-
-**Evaluation & delivery**
-
-![LangSmith](https://img.shields.io/badge/LangSmith-0F172A?style=flat-square&logo=langchain&logoColor=38BDF8)
-![pytest](https://img.shields.io/badge/pytest-0F172A?style=flat-square&logo=pytest&logoColor=38BDF8)
-![Jest](https://img.shields.io/badge/Jest-0F172A?style=flat-square&logo=jest&logoColor=38BDF8)
-![Docker](https://img.shields.io/badge/Docker-0F172A?style=flat-square&logo=docker&logoColor=38BDF8)
-![AWS](https://img.shields.io/badge/AWS-0F172A?style=flat-square&logoColor=38BDF8)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0F172A?style=flat-square&logo=githubactions&logoColor=38BDF8)
-
-<br />
-
-<details>
-<summary><strong>How I engineer dependable agents</strong></summary>
-
-<br />
-
-- **Bound execution.** Set step limits, timeouts, context budgets, and recovery paths.
-- **Scope access.** Use least privilege, document-level permissions, and isolated user memory.
-- **Keep people in control.** Require human approval for writes and retain audit trails.
-- **Evaluate changes.** Version prompts, tool schemas, and structured outputs; replay representative tasks in CI.
-- **Inspect failures.** Trace runs, document failure cases, and turn them into regression tests.
-- **Justify complexity.** Compare architectures against task success, latency, and cost.
-
-</details>
+![Figma](https://img.shields.io/badge/Figma-12062B?style=flat-square&logo=figma&logoColor=D4F34A)
+![GSAP](https://img.shields.io/badge/GSAP-12062B?style=flat-square&logo=gsap&logoColor=D4F34A)
+![Three.js](https://img.shields.io/badge/Three.js-12062B?style=flat-square&logo=threedotjs&logoColor=D4F34A)
+![Lenis](https://img.shields.io/badge/Lenis-12062B?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-12062B?style=flat-square&logo=typescript&logoColor=D4F34A)
+![React](https://img.shields.io/badge/React-12062B?style=flat-square&logo=react&logoColor=D4F34A)
+![Python](https://img.shields.io/badge/Python-12062B?style=flat-square&logo=python&logoColor=D4F34A)
+![FastAPI](https://img.shields.io/badge/FastAPI-12062B?style=flat-square&logo=fastapi&logoColor=D4F34A)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-12062B?style=flat-square&logo=postgresql&logoColor=D4F34A)
+![Jest](https://img.shields.io/badge/Jest-12062B?style=flat-square&logo=jest&logoColor=D4F34A)
+![Docker](https://img.shields.io/badge/Docker-12062B?style=flat-square&logo=docker&logoColor=D4F34A)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-12062B?style=flat-square&logo=githubactions&logoColor=D4F34A)
 
 <details>
 <summary><strong>Background & education</strong></summary>
@@ -123,7 +73,7 @@ March 2023 to Present · Remote, United States
 
 **Front End Engineer · Advergic.com**  
 November 2021 to March 2023 · Islamabad  
-Built React dashboards and TypeScript API integrations, reduced dashboard render time by 19%, and added 60 Jest tests for critical flows and API failures.
+Built React dashboards and TypeScript API integrations, and reduced dashboard render time by 19%.
 
 **MS in Computer Science, AI Track**  
 Ghulam Ishaq Khan Institute of Engineering Sciences
@@ -137,15 +87,15 @@ VU Pakistan, Islamabad
 
 <div align="center">
 
-### Let's build something dependable.
+### What should your next visitor do?
 
-Interested in agent workflows, retrieval systems, or evaluating LLM applications?<br />
-**[Get in touch](mailto:xdcoder3289@gmail.com)** · **[Connect on LinkedIn](https://www.linkedin.com/in/muhammad-salman-ahmed/)** · **[Find me on X](https://x.com/lamebrowndev)**
+Tell me what your customers ask before they buy.<br />
+**[Start a project](https://fizzyfinch.agency/contact-us)**
 
 <br />
 
 ![Contribution snake animation](https://raw.githubusercontent.com/lamebrowndev/lamebrowndev/output/snake.svg)
 
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:1E3A8A,100:06B6D4&height=110&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:12062B,100:3B2470&height=110&section=footer)
 
 </div>
